@@ -1,0 +1,1 @@
+# Content Moderation Ethics\n\nContent Moderation Ethics - Evidence-based systemic critique.\n\nKeywords: content, moderation, ethics\n\nView full investigation: https://ai-labor-truth.manus.space
